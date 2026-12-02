@@ -1,0 +1,24 @@
+# Family and relay secrets (never commit)
+*.secret_family_key
+*.public_family_id
+**/keys/
+**/family-keys/
+**/production-keys/
+secret_id_key
+ed25519_master_id_secret_key
+ed25519_signing_secret_key
+control_auth_cookie
+*.authcookie
+# Local configurations, backups, fixtures and logs
+anonrc
+anonrc.*
+*.defaults
+*.conf
+*.log
+*.tar.gz
+*.deb
+.family-backup.*/
+deployment-backup.*/
+bulk-test.*/
+__pycache__/
+.DS_Store
